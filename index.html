@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+       <meta charset="UTF-8" />
+       <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+       <link rel="stylesheet" href="styles/main.css" />
+       <title>dashboard-dev</title>
+</head>
+
+<body>
+       <div id="app">
+              <aside class="sidebar">
+                     <div></div>
+              </aside>
+              <div class="navbar">
+                     <input class="search" type="text" placeholder="Buscar" />
+                     <button class="enter">Enter </button>
+                     <button class="btn-Clima" data-category="weather">Clima</button>
+                     <button class="btn-Pelicula" data-category="movies">Peliculas</button>
+              </div>
+              <main class="main-content">
+
+              </main>
+       </div>
+       <!-- Tu script de Vite -->
+       <script type="module" src="/js/main.js"></script>
+       <script type="module" src="/js/weather-api.js"></script>
+</body>
+
+</html>
