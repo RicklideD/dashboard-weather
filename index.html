@@ -1,30 +1,37 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 
 <head>
        <meta charset="UTF-8" />
        <link rel="icon" type="image/svg+xml" href="/vite.svg" />
        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
        <link rel="stylesheet" href="styles/main.css" />
-       <title>dashboard-dev</title>
+       <title>Clima · Dashboard</title>
 </head>
 
 <body>
        <div id="app">
-              <aside class="sidebar">
-                     <div></div>
-              </aside>
-              <div class="navbar">
-                     <input class="search" type="text" placeholder="Buscar" />
-                     <button class="enter">Enter </button>
-                     <button class="btn-Clima" data-category="weather">Clima</button>
-                     <button class="btn-Pelicula" data-category="movies">Peliculas</button>
-              </div>
+              <header class="navbar">
+                     <div class="brand">
+                            <span class="brand-icon" aria-hidden="true">☀</span>
+                            <div class="brand-text">
+                                   <h1 class="app-title">Clima <span>en Vivo</span></h1>
+                                   <p class="app-tagline">Pronóstico y condiciones atmosféricas</p>
+                            </div>
+                     </div>
+                     <div class="search-group">
+                            <input class="search" type="text" placeholder="Buscar una ciudad..." aria-label="Buscar ciudad" />
+                            <button class="enter" type="button">Buscar</button>
+                     </div>
+              </header>
               <main class="main-content">
-
+                     <div class="empty-state">
+                            <p class="empty-state-title">Consulta el clima en tiempo real</p>
+                            <p class="empty-state-subtitle">Escribe el nombre de una ciudad arriba y presiona <strong>Enter</strong> o <strong>Buscar</strong> para ver temperatura, pronóstico por horas, condiciones del aire y próximos días.</p>
+                     </div>
               </main>
        </div>
-       <!-- Tu script de Vite -->
+       
        <script type="module" src="/js/main.js"></script>
        <script type="module" src="/js/weather-api.js"></script>
 </body>
