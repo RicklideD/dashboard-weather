@@ -22,12 +22,8 @@ export async function getWeather(city) {
               datos = await Promise.all(respuestas.map((r) => {
                      return r.json(); 
               }))        
-
-              console.log(datos);
               
-              return datos;
-
-              
+              return datos;   
               
        } catch (error) {
               console.error(error);          

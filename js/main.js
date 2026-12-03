@@ -1,7 +1,6 @@
 import "../styles/main.css";
 import { getWeather } from "./weather-api.js";
 
-
 const ciudadInput = document.querySelector(".search");
 const mainContent = document.querySelector(".main-content");
 const buscarBoton = document.querySelector(".enter");
@@ -140,8 +139,6 @@ function generarLayaoutClima(datosActual, datosFuturos) {
 let itemsW4 = '';
 const listaDias = datosFuturos.forecast.forecastday;
 
-
-console.log("Días recibidos de la API:", listaDias.length);
 
 for (let i = 0; i < listaDias.length; i++) {
        const iconApiW4 =
